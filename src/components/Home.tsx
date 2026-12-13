@@ -4,11 +4,11 @@ import OpeningCrawl from "./OpeningCrawl.tsx";
 
 const Home = () => {
     return (
-        <main>
+        <>
             <Hero/>
             <DreamTeam/>
             <OpeningCrawl/>
-        </main>
+        </>
     )
 }
 

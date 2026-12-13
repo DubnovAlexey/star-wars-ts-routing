@@ -19,7 +19,7 @@ export async function fetchJson(url: string, signal: AbortSignal, request: typeo
     return result;
   } catch (error) {
     if (signal.aborted) throw signal.reason ?? new DOMException('Request cancelled', 'AbortError');
-    if (controller.signal.aborted) throw new Error('The data request timed out. Please try again.');
+    if (controller.signal.aborted) throw new Error('The data request timed out. Please try again.', {cause: error});
     throw error;
   } finally {
     clearTimeout(deadline);

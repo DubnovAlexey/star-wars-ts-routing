@@ -8,14 +8,17 @@ import ErrorPage from "./ErrorPage.tsx";
 
 const Main = () => {
 
+    // Одна главная область на все страницы: и на «About me», и на странице героя
     return (
-        <Routes>
-            {['/', navItems[0]].map(path => <Route key={path} path={path} element={<Home/>}/>)}
-            {[`${navItems[1]}/:heroId`, `${navItems[1]}`].map(path => <Route key={path} path={path} element={<AboutMe/>}/>)}
-            <Route path={navItems[2]} element={<StarWars/>}/>
-            <Route path={navItems[3]} element={<Contact/>}/>
-            <Route path={'*'} element={<ErrorPage/>}/>
-        </Routes>
+        <main>
+            <Routes>
+                {['/', navItems[0]].map(path => <Route key={path} path={path} element={<Home/>}/>)}
+                {[`${navItems[1]}/:heroId`, `${navItems[1]}`].map(path => <Route key={path} path={path} element={<AboutMe/>}/>)}
+                <Route path={navItems[2]} element={<StarWars/>}/>
+                <Route path={navItems[3]} element={<Contact/>}/>
+                <Route path={'*'} element={<ErrorPage/>}/>
+            </Routes>
+        </main>
     )
 }
 
