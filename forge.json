@@ -1,0 +1,4 @@
+{
+  "name": "star-wars-ts-routing",
+  "pages": ["/", "#/About me", "#/About me/c3po", "#/Star Wars", "#/Contact", "#/not-found"]
+}
